@@ -1183,11 +1183,11 @@ function drawBoard() {
   const riverMidY = riverY + riverH / 2;
   if (boardFlipped) {
     // 翻转视角：楚河在右，汉界在左
-    ctx.fillText('汉  界', PAD + 2 * CELL, riverMidY);
-    ctx.fillText('楚  河', PAD + 6 * CELL, riverMidY);
+    ctx.fillText('国际象棋', PAD + 2 * CELL, riverMidY);
+    ctx.fillText('中国象棋', PAD + 6 * CELL, riverMidY);
   } else {
-    ctx.fillText('楚  河', PAD + 2 * CELL, riverMidY);
-    ctx.fillText('汉  界', PAD + 6 * CELL, riverMidY);
+    ctx.fillText('中国象棋', PAD + 2 * CELL, riverMidY);
+    ctx.fillText('国际象棋', PAD + 6 * CELL, riverMidY);
   }
 
   // Grid lines
